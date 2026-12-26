@@ -146,3 +146,9 @@ python test_airplay_sender.py <端末IP> 5000
 | `src/.../AirPlayCrypto.java` | PKCS#1/PKCS#8 PEM パーサー、任意 `assets/default_rsa.pem` 読込、RSA/AES 処理 |
 | `src/.../BufferConfig.java` | カスタムバッファパラメータ計算（80 – 2000 ms） |
 | `src/.../Base64Util.java` | 自前 Base64 ユーティリティ |
+
+---
+
+## AI 支援開発に関する表記
+
+本プロジェクトは、人間による設計・判断および実機検証（Sony Walkman NW-F885）のもとで、コード実装・デバッグ・ドキュメント作成・多言語対応に AI アシスタントを広く活用して開発されました。コードベースは意図的に小さく、依存関係ゼロの純 Java で構成されており、[MIT License](LICENSE) のもとで誰でも容易に内容を確認・監査・ソースからビルドできます。

@@ -146,3 +146,9 @@ python test_airplay_sender.py <device_ip> 5000
 | `src/.../AirPlayCrypto.java` | PKCS#1/PKCS#8 PEM parser, optional `assets/default_rsa.pem` loader, RSA/AES crypto |
 | `src/.../BufferConfig.java` | Custom buffer parameter mapping (80 – 2000 ms) |
 | `src/.../Base64Util.java` | Self-contained Base64 helper |
+
+---
+
+## AI-Assisted Development Disclosure
+
+This project was developed with substantial AI assistance for code generation, debugging, documentation, and localization, under human direction and verified on physical hardware (Sony Walkman NW-F885). The codebase is intentionally small, pure Java, and dependency-free so it remains straightforward to inspect, audit, and build from source under the [MIT License](LICENSE).
