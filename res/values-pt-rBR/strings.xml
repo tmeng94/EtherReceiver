@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EtherReceiver</string>
+    <string name="subtitle_format">AirPlay 1 (RAOP)  |  Android %1$s</string>
+    <string name="btn_start">Iniciar</string>
+    <string name="btn_stop">Parar</string>
+    <string name="label_receiver_name">Nome do receptor</string>
+    <string name="label_buffer">Buffer (ms, maior = mais suave)</string>
+    <string name="btn_custom">Outro</string>
+    <string name="dialog_custom_buffer_title">Buffer personalizado (%1$d - %2$d ms)</string>
+    <string name="btn_apply">Aplicar</string>
+    <string name="btn_cancel">Cancelar</string>
+    <string name="label_logs">Registros</string>
+    <string name="dialog_lang_title">Idioma</string>
+    <string name="lang_system">Seguir sistema</string>
+    <string name="status_line_state">Estado:   %1$s</string>
+    <string name="status_line_address">Endereço: %1$s:%2$d</string>
+    <string name="status_line_client">Cliente:  %1$s</string>
+    <string name="status_line_codec_vol">Codec:    %1$s  |  Vol.: %2$s</string>
+    <string name="status_line_buffer">Buffer:   %1$d ms</string>
+    <string name="status_line_packets">Pacotes:  rx=%1$d reprod=%2$d perd=%3$d</string>
+    <string name="state_stopped">Parado</string>
+    <string name="state_listening">Aguardando</string>
+    <string name="state_connected">Conectado</string>
+    <string name="state_playing">Reproduzindo</string>
+    <string name="state_error">Erro: %1$s</string>
+    <string name="status_idle">Ocioso</string>
+    <string name="status_muted">mudo</string>
+    <string name="notif_starting">Iniciando %1$s...</string>
+    <string name="notif_listening">Aguardando: %1$s (%2$s:%3$d)</string>
+    <string name="notif_playing">Reproduzindo de %1$s (%2$s)</string>
+    <string name="welcome_title">Bem-vindo ao EtherReceiver</string>
+    <string name="welcome_message">Nenhuma chave proprietária está incluída.\n\n• Transmissores Android / Windows funcionam imediatamente em modo aberto (et=0).\n• Para receber áudio criptografado AirPlay 1 de dispositivos Apple (iOS / macOS), você pode importar opcionalmente uma chave privada RSA de 2048 bits (PEM PKCS#1 ou PKCS#8).</string>
+    <string name="welcome_continue">Continuar</string>
+    <string name="welcome_import">Importar chave</string>
+    <string name="key_badge_plain">Chave: Aberta</string>
+    <string name="key_badge_rsa">Chave: RSA</string>
+    <string name="dialog_key_title">Chave RSA do AirPlay</string>
+    <string name="key_action_paste">Colar texto PEM</string>
+    <string name="key_action_file">Escolher arquivo local</string>
+    <string name="key_action_clear">Remover chave (modo aberto)</string>
+    <string name="dialog_paste_title">Colar chave privada RSA (PEM)</string>
+    <string name="dialog_paste_hint">-----BEGIN RSA PRIVATE KEY-----\n...\n-----END RSA PRIVATE KEY-----</string>
+    <string name="key_import_ok">Chave RSA importada (Apple AirPlay ativado)</string>
+    <string name="key_import_fail">Chave inválida: %1$s</string>
+    <string name="key_cleared">Chave RSA removida (modo aberto)</string>
+</resources>

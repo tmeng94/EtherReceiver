@@ -1,0 +1,10 @@
+build/
+debug.keystore
+*.keystore
+*.jks
+airport.key
+*.apk
+*.dex
+*.class
+*.zip
+__pycache__/

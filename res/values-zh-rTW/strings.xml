@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EtherReceiver</string>
+    <string name="subtitle_format">AirPlay 1 (RAOP)  |  Android %1$s</string>
+    <string name="btn_start">啟動</string>
+    <string name="btn_stop">停止</string>
+    <string name="label_receiver_name">接收端名稱</string>
+    <string name="label_buffer">緩衝（ms，越大越流暢）</string>
+    <string name="btn_custom">自訂</string>
+    <string name="dialog_custom_buffer_title">自訂緩衝（%1$d - %2$d ms）</string>
+    <string name="btn_apply">套用</string>
+    <string name="btn_cancel">取消</string>
+    <string name="label_logs">日誌</string>
+    <string name="dialog_lang_title">介面語言</string>
+    <string name="lang_system">跟隨系統</string>
+    <string name="status_line_state">狀態： %1$s</string>
+    <string name="status_line_address">位址： %1$s:%2$d</string>
+    <string name="status_line_client">裝置： %1$s</string>
+    <string name="status_line_codec_vol">編碼： %1$s  |  音量：%2$s</string>
+    <string name="status_line_buffer">緩衝： %1$d ms</string>
+    <string name="status_line_packets">封包： 接收=%1$d 播放=%2$d 遺失=%3$d</string>
+    <string name="state_stopped">已停止</string>
+    <string name="state_listening">監聽中</string>
+    <string name="state_connected">已連線</string>
+    <string name="state_playing">播放中</string>
+    <string name="state_error">錯誤：%1$s</string>
+    <string name="status_idle">閒置</string>
+    <string name="status_muted">靜音</string>
+    <string name="notif_starting">正在啟動 %1$s...</string>
+    <string name="notif_listening">監聽中：%1$s (%2$s:%3$d)</string>
+    <string name="notif_playing">正在播放：%1$s (%2$s)</string>
+    <string name="welcome_title">歡迎使用 EtherReceiver</string>
+    <string name="welcome_message">本應用程式不內建任何專有金鑰。\n\n• Android / Windows 傳送端可在明文模式（et=0）下直接使用。\n• 如需接收 Apple 裝置（iOS / macOS）的加密 AirPlay 1 音訊，可自行匯入 2048 位元 RSA 私鑰（PKCS#1 或 PKCS#8 PEM 格式）。</string>
+    <string name="welcome_continue">直接使用</string>
+    <string name="welcome_import">匯入金鑰</string>
+    <string name="key_badge_plain">金鑰：明文</string>
+    <string name="key_badge_rsa">金鑰：RSA</string>
+    <string name="dialog_key_title">AirPlay RSA 金鑰</string>
+    <string name="key_action_paste">貼上 PEM 文字</string>
+    <string name="key_action_file">選擇本機檔案</string>
+    <string name="key_action_clear">清除金鑰（切回明文模式）</string>
+    <string name="dialog_paste_title">貼上 RSA 私鑰（PEM）</string>
+    <string name="dialog_paste_hint">-----BEGIN RSA PRIVATE KEY-----\n...\n-----END RSA PRIVATE KEY-----</string>
+    <string name="key_import_ok">RSA 金鑰已匯入（已啟用 Apple AirPlay）</string>
+    <string name="key_import_fail">金鑰無效：%1$s</string>
+    <string name="key_cleared">已清除金鑰（已切回明文模式）</string>
+</resources>

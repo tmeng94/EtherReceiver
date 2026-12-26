@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EtherReceiver</string>
+    <string name="subtitle_format">AirPlay 1 (RAOP)  |  Android %1$s</string>
+    <string name="btn_start">Старт</string>
+    <string name="btn_stop">Стоп</string>
+    <string name="label_receiver_name">Имя приёмника</string>
+    <string name="label_buffer">Буфер (мс, больше = плавнее)</string>
+    <string name="btn_custom">Свой</string>
+    <string name="dialog_custom_buffer_title">Свой буфер (%1$d - %2$d мс)</string>
+    <string name="btn_apply">Применить</string>
+    <string name="btn_cancel">Отмена</string>
+    <string name="label_logs">Журнал</string>
+    <string name="dialog_lang_title">Язык</string>
+    <string name="lang_system">Как в системе</string>
+    <string name="status_line_state">Статус: %1$s</string>
+    <string name="status_line_address">Адрес:  %1$s:%2$d</string>
+    <string name="status_line_client">Клиент: %1$s</string>
+    <string name="status_line_codec_vol">Кодек:  %1$s  |  Громк.: %2$s</string>
+    <string name="status_line_buffer">Буфер:  %1$d мс</string>
+    <string name="status_line_packets">Пакеты: приём=%1$d воспр=%2$d потери=%3$d</string>
+    <string name="state_stopped">Остановлен</string>
+    <string name="state_listening">Ожидание</string>
+    <string name="state_connected">Подключён</string>
+    <string name="state_playing">Воспроизведение</string>
+    <string name="state_error">Ошибка: %1$s</string>
+    <string name="status_idle">Простой</string>
+    <string name="status_muted">без звука</string>
+    <string name="notif_starting">Запуск %1$s...</string>
+    <string name="notif_listening">Ожидание: %1$s (%2$s:%3$d)</string>
+    <string name="notif_playing">Воспроизведение с %1$s (%2$s)</string>
+    <string name="welcome_title">Добро пожаловать в EtherReceiver</string>
+    <string name="welcome_message">Проприетарный ключ не встроен.\n\n• Отправители Android / Windows сразу работают в открытом режиме (et=0).\n• Для приёма зашифрованного потока AirPlay 1 с устройств Apple (iOS / macOS) можно импортировать приватный ключ RSA 2048 бит (PKCS#1 или PKCS#8 PEM).</string>
+    <string name="welcome_continue">Продолжить</string>
+    <string name="welcome_import">Импорт ключа</string>
+    <string name="key_badge_plain">Ключ: Нет</string>
+    <string name="key_badge_rsa">Ключ: RSA</string>
+    <string name="dialog_key_title">RSA-ключ AirPlay</string>
+    <string name="key_action_paste">Вставить текст PEM</string>
+    <string name="key_action_file">Выбрать локальный файл</string>
+    <string name="key_action_clear">Удалить ключ (без шифрования)</string>
+    <string name="dialog_paste_title">Вставьте приватный ключ RSA (PEM)</string>
+    <string name="dialog_paste_hint">-----BEGIN RSA PRIVATE KEY-----\n...\n-----END RSA PRIVATE KEY-----</string>
+    <string name="key_import_ok">RSA-ключ импортирован (Apple AirPlay включён)</string>
+    <string name="key_import_fail">Неверный ключ: %1$s</string>
+    <string name="key_cleared">RSA-ключ удалён (открытый режим)</string>
+</resources>

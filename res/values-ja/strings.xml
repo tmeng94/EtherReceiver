@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EtherReceiver</string>
+    <string name="subtitle_format">AirPlay 1 (RAOP)  |  Android %1$s</string>
+    <string name="btn_start">開始</string>
+    <string name="btn_stop">停止</string>
+    <string name="label_receiver_name">レシーバー名</string>
+    <string name="label_buffer">バッファ (ms、大きいほど安定)</string>
+    <string name="btn_custom">カスタム</string>
+    <string name="dialog_custom_buffer_title">カスタムバッファ (%1$d - %2$d ms)</string>
+    <string name="btn_apply">適用</string>
+    <string name="btn_cancel">キャンセル</string>
+    <string name="label_logs">ログ</string>
+    <string name="dialog_lang_title">言語</string>
+    <string name="lang_system">システムに従う</string>
+    <string name="status_line_state">状態:    %1$s</string>
+    <string name="status_line_address">アドレス: %1$s:%2$d</string>
+    <string name="status_line_client">送信元:  %1$s</string>
+    <string name="status_line_codec_vol">コーデック: %1$s | 音量: %2$s</string>
+    <string name="status_line_buffer">バッファ: %1$d ms</string>
+    <string name="status_line_packets">パケット: 受信=%1$d 再生=%2$d 欠落=%3$d</string>
+    <string name="state_stopped">停止中</string>
+    <string name="state_listening">待機中</string>
+    <string name="state_connected">接続済み</string>
+    <string name="state_playing">再生中</string>
+    <string name="state_error">エラー: %1$s</string>
+    <string name="status_idle">待機</string>
+    <string name="status_muted">ミュート</string>
+    <string name="notif_starting">%1$s を起動中...</string>
+    <string name="notif_listening">待機中: %1$s (%2$s:%3$d)</string>
+    <string name="notif_playing">再生中: %1$s (%2$s)</string>
+    <string name="welcome_title">EtherReceiver へようこそ</string>
+    <string name="welcome_message">本アプリにはプロプライエタリな鍵は含まれていません。\n\n• Android / Windows 送信側は平文モード（et=0）でそのまま利用できます。\n• Apple 端末（iOS / macOS）からの暗号化 AirPlay 1 受信を有効にするには、2048-bit RSA 秘密鍵（PKCS#1 または PKCS#8 PEM）を任意でインポートしてください。</string>
+    <string name="welcome_continue">このまま使う</string>
+    <string name="welcome_import">鍵をインポート</string>
+    <string name="key_badge_plain">鍵: 平文</string>
+    <string name="key_badge_rsa">鍵: RSA</string>
+    <string name="dialog_key_title">AirPlay RSA 鍵</string>
+    <string name="key_action_paste">PEM テキストを貼り付け</string>
+    <string name="key_action_file">ローカルファイルを選択</string>
+    <string name="key_action_clear">鍵を削除（平文モードへ）</string>
+    <string name="dialog_paste_title">RSA 秘密鍵 (PEM) を貼り付け</string>
+    <string name="dialog_paste_hint">-----BEGIN RSA PRIVATE KEY-----\n...\n-----END RSA PRIVATE KEY-----</string>
+    <string name="key_import_ok">RSA 鍵をインポートしました（Apple AirPlay 有効）</string>
+    <string name="key_import_fail">無効な鍵です: %1$s</string>
+    <string name="key_cleared">鍵を削除しました（平文モード）</string>
+</resources>

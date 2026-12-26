@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EtherReceiver</string>
+    <string name="subtitle_format">AirPlay 1 (RAOP)  |  Android %1$s</string>
+    <string name="btn_start">Start</string>
+    <string name="btn_stop">Stopp</string>
+    <string name="label_receiver_name">Empfängername</string>
+    <string name="label_buffer">Puffer (ms, höher = flüssiger)</string>
+    <string name="btn_custom">Eigener</string>
+    <string name="dialog_custom_buffer_title">Eigener Puffer (%1$d - %2$d ms)</string>
+    <string name="btn_apply">Übernehmen</string>
+    <string name="btn_cancel">Abbrechen</string>
+    <string name="label_logs">Protokoll</string>
+    <string name="dialog_lang_title">Sprache</string>
+    <string name="lang_system">Systemsprache</string>
+    <string name="status_line_state">Status:  %1$s</string>
+    <string name="status_line_address">Adresse: %1$s:%2$d</string>
+    <string name="status_line_client">Sender:  %1$s</string>
+    <string name="status_line_codec_vol">Codec:   %1$s  |  Lautst.: %2$s</string>
+    <string name="status_line_buffer">Puffer:  %1$d ms</string>
+    <string name="status_line_packets">Pakete:  empf=%1$d gespielt=%2$d verl=%3$d</string>
+    <string name="state_stopped">Gestoppt</string>
+    <string name="state_listening">Bereit</string>
+    <string name="state_connected">Verbunden</string>
+    <string name="state_playing">Wiedergabe</string>
+    <string name="state_error">Fehler: %1$s</string>
+    <string name="status_idle">Leerlauf</string>
+    <string name="status_muted">stumm</string>
+    <string name="notif_starting">Starte %1$s...</string>
+    <string name="notif_listening">Bereit: %1$s (%2$s:%3$d)</string>
+    <string name="notif_playing">Wiedergabe von %1$s (%2$s)</string>
+    <string name="welcome_title">Willkommen bei EtherReceiver</string>
+    <string name="welcome_message">Es ist kein proprietärer Schlüssel enthalten.\n\n• Android- / Windows-Sender funktionieren sofort im Klartextmodus (et=0).\n• Für verschlüsselte AirPlay-1-Streams von Apple-Geräten (iOS / macOS) kann optional ein privater 2048-Bit-RSA-Schlüssel (PKCS#1 oder PKCS#8 PEM) importiert werden.</string>
+    <string name="welcome_continue">Weiter</string>
+    <string name="welcome_import">Schlüssel importieren</string>
+    <string name="key_badge_plain">Schlüssel: Klar</string>
+    <string name="key_badge_rsa">Schlüssel: RSA</string>
+    <string name="dialog_key_title">AirPlay-RSA-Schlüssel</string>
+    <string name="key_action_paste">PEM-Text einfügen</string>
+    <string name="key_action_file">Lokale Datei wählen</string>
+    <string name="key_action_clear">Schlüssel löschen (Klartext)</string>
+    <string name="dialog_paste_title">Privaten RSA-Schlüssel (PEM) einfügen</string>
+    <string name="dialog_paste_hint">-----BEGIN RSA PRIVATE KEY-----\n...\n-----END RSA PRIVATE KEY-----</string>
+    <string name="key_import_ok">RSA-Schlüssel importiert (Apple AirPlay aktiv)</string>
+    <string name="key_import_fail">Ungültiger Schlüssel: %1$s</string>
+    <string name="key_cleared">RSA-Schlüssel entfernt (Klartextmodus)</string>
+</resources>

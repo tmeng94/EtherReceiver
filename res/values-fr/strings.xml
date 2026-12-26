@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EtherReceiver</string>
+    <string name="subtitle_format">AirPlay 1 (RAOP)  |  Android %1$s</string>
+    <string name="btn_start">Démarrer</string>
+    <string name="btn_stop">Arrêter</string>
+    <string name="label_receiver_name">Nom du récepteur</string>
+    <string name="label_buffer">Tampon (ms, plus grand = plus fluide)</string>
+    <string name="btn_custom">Perso.</string>
+    <string name="dialog_custom_buffer_title">Tampon personnalisé (%1$d - %2$d ms)</string>
+    <string name="btn_apply">Appliquer</string>
+    <string name="btn_cancel">Annuler</string>
+    <string name="label_logs">Journaux</string>
+    <string name="dialog_lang_title">Langue</string>
+    <string name="lang_system">Suivre le système</string>
+    <string name="status_line_state">État :    %1$s</string>
+    <string name="status_line_address">Adresse : %1$s:%2$d</string>
+    <string name="status_line_client">Client :  %1$s</string>
+    <string name="status_line_codec_vol">Codec :   %1$s  |  Vol. : %2$s</string>
+    <string name="status_line_buffer">Tampon :  %1$d ms</string>
+    <string name="status_line_packets">Paquets : rx=%1$d lus=%2$d perdus=%3$d</string>
+    <string name="state_stopped">Arrêté</string>
+    <string name="state_listening">En écoute</string>
+    <string name="state_connected">Connecté</string>
+    <string name="state_playing">Lecture</string>
+    <string name="state_error">Erreur : %1$s</string>
+    <string name="status_idle">Inactif</string>
+    <string name="status_muted">muet</string>
+    <string name="notif_starting">Démarrage de %1$s...</string>
+    <string name="notif_listening">En écoute : %1$s (%2$s:%3$d)</string>
+    <string name="notif_playing">Lecture depuis %1$s (%2$s)</string>
+    <string name="welcome_title">Bienvenue sur EtherReceiver</string>
+    <string name="welcome_message">Aucune clé propriétaire n\'est incluse.\n\n• Les émetteurs Android / Windows fonctionnent directement en mode clair (et=0).\n• Pour recevoir des flux AirPlay 1 chiffrés depuis des appareils Apple (iOS / macOS), vous pouvez importer une clé privée RSA 2048 bits (PEM PKCS#1 ou PKCS#8).</string>
+    <string name="welcome_continue">Continuer</string>
+    <string name="welcome_import">Importer la clé</string>
+    <string name="key_badge_plain">Clé : Claire</string>
+    <string name="key_badge_rsa">Clé : RSA</string>
+    <string name="dialog_key_title">Clé RSA AirPlay</string>
+    <string name="key_action_paste">Coller le texte PEM</string>
+    <string name="key_action_file">Choisir un fichier local</string>
+    <string name="key_action_clear">Supprimer la clé (mode clair)</string>
+    <string name="dialog_paste_title">Coller la clé privée RSA (PEM)</string>
+    <string name="dialog_paste_hint">-----BEGIN RSA PRIVATE KEY-----\n...\n-----END RSA PRIVATE KEY-----</string>
+    <string name="key_import_ok">Clé RSA importée (Apple AirPlay activé)</string>
+    <string name="key_import_fail">Clé invalide : %1$s</string>
+    <string name="key_cleared">Clé RSA supprimée (mode clair)</string>
+</resources>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EtherReceiver</string>
+    <string name="subtitle_format">AirPlay 1 (RAOP)  |  Android %1$s</string>
+    <string name="btn_start">Start</string>
+    <string name="btn_stop">Stop</string>
+    <string name="label_receiver_name">Receiver Name</string>
+    <string name="label_buffer">Buffer (ms, higher = smoother)</string>
+    <string name="btn_custom">Custom</string>
+    <string name="dialog_custom_buffer_title">Custom Buffer (%1$d - %2$d ms)</string>
+    <string name="btn_apply">Apply</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="label_logs">Logs</string>
+    <string name="dialog_lang_title">Language</string>
+    <string name="lang_system">Follow System</string>
+    <string name="status_line_state">State:   %1$s</string>
+    <string name="status_line_address">Address: %1$s:%2$d</string>
+    <string name="status_line_client">Client:  %1$s</string>
+    <string name="status_line_codec_vol">Codec:   %1$s  |  Vol: %2$s</string>
+    <string name="status_line_buffer">Buffer:  %1$d ms</string>
+    <string name="status_line_packets">Packets: rx=%1$d play=%2$d lost=%3$d</string>
+    <string name="state_stopped">Stopped</string>
+    <string name="state_listening">Listening</string>
+    <string name="state_connected">Connected</string>
+    <string name="state_playing">Playing</string>
+    <string name="state_error">Error: %1$s</string>
+    <string name="status_idle">Idle</string>
+    <string name="status_muted">muted</string>
+    <string name="notif_starting">Starting %1$s...</string>
+    <string name="notif_listening">Listening: %1$s (%2$s:%3$d)</string>
+    <string name="notif_playing">Playing from %1$s (%2$s)</string>
+    <string name="welcome_title">Welcome to EtherReceiver</string>
+    <string name="welcome_message">No proprietary key is bundled.\n\n• Android / Windows senders work immediately in plaintext mode (et=0).\n• To receive encrypted AirPlay 1 streams from Apple devices (iOS / macOS), optionally import a 2048-bit RSA private key (PKCS#1 or PKCS#8 PEM).</string>
+    <string name="welcome_continue">Continue</string>
+    <string name="welcome_import">Import Key</string>
+    <string name="key_badge_plain">Key: Plain</string>
+    <string name="key_badge_rsa">Key: RSA</string>
+    <string name="dialog_key_title">AirPlay RSA Key</string>
+    <string name="key_action_paste">Paste PEM Text</string>
+    <string name="key_action_file">Pick Local File</string>
+    <string name="key_action_clear">Clear Key (Plaintext Mode)</string>
+    <string name="dialog_paste_title">Paste RSA Private Key (PEM)</string>
+    <string name="dialog_paste_hint">-----BEGIN RSA PRIVATE KEY-----\n...\n-----END RSA PRIVATE KEY-----</string>
+    <string name="key_import_ok">RSA key imported (Apple AirPlay enabled)</string>
+    <string name="key_import_fail">Invalid key: %1$s</string>
+    <string name="key_cleared">RSA key removed (plaintext mode)</string>
+</resources>
